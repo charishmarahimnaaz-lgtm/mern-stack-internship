@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+.container {
+display: grid;
+grid-template-columns: auto auto auto;
+grid-template-rows: 100px 100px;
+gap: 10px;
+border: 2px solid black;
+padding: 10px;
+}
+
+.box {
+background-color: lightblue;
+border: 2px solid blue;
+text-align: center;
+padding-top: 35px;
+font-size: 20px;
+}
+.item1 {
+grid-row-start: 1;
+grid-row-end: 3;
+background-color: violet;
+}
+</style>
+</head>
+<body>
+<h2>CSS Grid Properties Example</h2>
+<div class="container"><div class="box item1">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration Form</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body{
+      background: black;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container{
+      background: white;
+      padding: 30px;
+      width: 400px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    h2{
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .input-box{
+      margin-bottom: 15px;
+    }
+    .input-box label{
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #444;
+    }
+    .input-box input,
+    .input-box select{
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+    }
+    .input-box input:focus,
+    .input-box select:focus{
+      border-color: #4facfe;
+    }
+    button{
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: olive;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover{
+background: brown;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Event Registration</h2>
+    <form>
+      <div class="input-box">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+      </div>
+      <div class="input-box">
+    <label>Branch</label>
+        <input type="text" placeholder="Enter your Branch" required>
+      </div>
+      <div class="input-box">
+        <label>SUC code</label>
+        <input type="text" placeholder="Enter your SUC code" required>
+      </div>
+      <div class="input-box">
+        <label>Roll Number</label>
+        <input type="text" placeholder="Enter your roll number" required>
+      </div>
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+      <div class="input-box">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number" required>
+      </div>
+      <div class="input-box">
+        <label>Event Type</label>
+        <select required>
+          <option value="">Select Event</option>
+          <option>Workshop</option>
+          <option>Seminar</option>
+          <option>Hackathon</option>
+          <option>Cultural Fest</option>
+        </select>
+      </div>
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>
+
